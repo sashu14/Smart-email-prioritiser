@@ -1,5 +1,7 @@
 # 📧 Smart Email Prioritizer
 
+[![Live Demo](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://smart-email-prioritiser-xdcmzfoxp7xdcaujrzuhvi.streamlit.app)
+
 Never miss an urgent email again. This tool reads your Gmail inbox, scores emails by urgency and importance using AI, and shows you the top 5 messages you should read first.
 
 ## 🚀 Getting Started
